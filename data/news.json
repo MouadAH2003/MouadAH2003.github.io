@@ -1,16 +1,215 @@
 {
-  "updated": "2026-12-15T14:10:00Z",
-  "items": [
-    {"title": "Automating CI/CD and AgentOps for BigQuery data agents", "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
-    {"title": "Conversational Analytics expands to Bigtable and Firestore in public preview", "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
-    {"title": "AlloyDB ScaNN index now compresses vectors automatically", "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
-    {"title": "How Airwallex ships real-time AI fraud models with Zipline AI and Bigtable", "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
-    {"title": "FLUX 3.1 Video: reference-to-video with synced sound", "url": "https://bfl.ai/blog/flux-3-1-video", "source": "Black Forest Labs", "category": "ai", "date": "2026-12-09"},
-    {"title": "OpenAI and Mazda use GPT-6 Astra in car-part engineering", "url": "https://openai.com/index/mazda-openai-automotive-design-astra/", "source": "OpenAI", "category": "ai", "date": "2026-12-09"},
-    {"title": "Nano Banana 3: layered, step-by-step image editing", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "source": "Google", "category": "ai", "date": "2026-12-08"},
-    {"title": "MIRAGE: open streaming video models that decide when to speak", "url": "https://kyutai.org/mirage", "source": "Kyutai", "category": "ai", "date": "2026-12-08"},
-    {"title": "State of AI 2026: a year of model usage across 3.1 quadrillion tokens", "url": "https://openrouter.ai/state-of-ai/2026", "source": "OpenRouter", "category": "ai", "date": "2026-12-08"},
-    {"title": "BigQuery document intelligence functions reach general availability", "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search", "source": "Google Cloud", "category": "data", "date": "2026-12-04"},
-    {"title": "Fine-grained access control for Apache Iceberg tables is GA", "url": "https://docs.cloud.google.com/lakehouse/docs/fine-grained-access-control", "source": "Google Cloud", "category": "data", "date": "2026-12-04"}
-  ]
+ "updated": "2026-12-15T14:37:11Z",
+ "items": [
+  {
+   "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+   "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Building self-improving agents with Issue Detection powered by MLflow",
+   "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+   "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "How to implement data retention policies with Auto-TTL",
+   "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "The guide to real-time data processing tools in 2027",
+   "url": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "We might be easier to clone than we think",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+   "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+   "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Why dim software factories are the way forward",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+   "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
+   "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Build and query Looker from Antigravity",
+   "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
+   "url": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "A decade of Amazon Redshift at Flutter UKI",
+   "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10"
+  }
+ ]
 }
