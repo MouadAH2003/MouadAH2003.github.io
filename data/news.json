@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-15T14:10:00Z",
+  "items": [
+    {"title": "Automating CI/CD and AgentOps for BigQuery data agents", "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
+    {"title": "Conversational Analytics expands to Bigtable and Firestore in public preview", "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
+    {"title": "AlloyDB ScaNN index now compresses vectors automatically", "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
+    {"title": "How Airwallex ships real-time AI fraud models with Zipline AI and Bigtable", "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable", "source": "Google Cloud", "category": "data", "date": "2026-12-11"},
+    {"title": "FLUX 3.1 Video: reference-to-video with synced sound", "url": "https://bfl.ai/blog/flux-3-1-video", "source": "Black Forest Labs", "category": "ai", "date": "2026-12-09"},
+    {"title": "OpenAI and Mazda use GPT-6 Astra in car-part engineering", "url": "https://openai.com/index/mazda-openai-automotive-design-astra/", "source": "OpenAI", "category": "ai", "date": "2026-12-09"},
+    {"title": "Nano Banana 3: layered, step-by-step image editing", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/", "source": "Google", "category": "ai", "date": "2026-12-08"},
+    {"title": "MIRAGE: open streaming video models that decide when to speak", "url": "https://kyutai.org/mirage", "source": "Kyutai", "category": "ai", "date": "2026-12-08"},
+    {"title": "State of AI 2026: a year of model usage across 3.1 quadrillion tokens", "url": "https://openrouter.ai/state-of-ai/2026", "source": "OpenRouter", "category": "ai", "date": "2026-12-08"},
+    {"title": "BigQuery document intelligence functions reach general availability", "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search", "source": "Google Cloud", "category": "data", "date": "2026-12-04"},
+    {"title": "Fine-grained access control for Apache Iceberg tables is GA", "url": "https://docs.cloud.google.com/lakehouse/docs/fine-grained-access-control", "source": "Google Cloud", "category": "data", "date": "2026-12-04"}
+  ]
+}

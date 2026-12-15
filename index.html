@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouad Ait Ha · Cloud Data & AI Engineer</title>
+<meta name="claude:search" content="A personal portfolio website for a cloud data and AI engineer, drawn like a dark survey map with a red-orange data route across copper contour lines. Visitors read about experience, skills, services and projects, and browse a daily-refreshed feed of data and AI news. Also known as a developer portfolio, personal homepage or resume site.">
+<meta name="description" content="Mouad Ait Ha, Cloud Data & AI Engineer in Morocco. Google Cloud Professional Data Engineer and Machine Learning Engineer building data platforms, RAG and agentic AI systems.">
+<meta property="og:title" content="Mouad Ait Ha · Cloud Data & AI Engineer">
+<meta property="og:description" content="Data platforms on Google Cloud, retrieval and agentic AI, MLOps.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef1f0,#0a141a);--sea:light-dark(#d5dfe3,#0f1f27);--land:light-dark(#f7f8f6,#11222b);
+--ink:light-dark(#0e1a21,#e7edef);--soft:light-dark(#43535b,#9fb0b7);--line:light-dark(#c3ccd0,#22363f);
+--contour:light-dark(#8f5229,#c88552);--route:light-dark(#c63d1b,#ec5f33);--card:light-dark(#ffffff,#13252e)}
+.hero,.dark{--bg:#0a141a;--sea:#0b1820;--land:#112530;--ink:#e9eff1;--soft:#9fb3bb;--line:#26404b;--card:#142c37;--contour:#c88552;--route:#ec5f33;color:var(--ink);color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+h3{font-size:20px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0}
+.lede{color:var(--soft);max-width:64ch;margin-bottom:36px}
+.scroll{overflow-x:auto}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;flex:none}
+nav .brand img{width:34px;height:34px;border-radius:8px}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px;color:var(--soft)}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--sea)}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 75% 40%,#12303c 0%,#0b1820 55%,#081117 100%);padding:0;position:relative;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,6vw,80px) clamp(24px,4vw,40px)}
+.legend{background:color-mix(in srgb,var(--land) 82%,transparent);border:1px solid var(--line);border-top:3px solid var(--route);border-radius:4px;padding:clamp(22px,3vw,38px);box-shadow:0 30px 60px -30px #000}
+.coord{font-size:14px;color:var(--contour);font-weight:600;margin-bottom:14px}
+.legend h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
+.role{font-size:clamp(18px,2vw,21px);font-weight:600;margin:10px 0 18px;color:var(--soft)}
+.claim{font-size:clamp(21px,2.4vw,26px);font-weight:800;line-height:1.25;margin-bottom:14px}
+.claim em{font-style:normal;color:var(--route)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.fig{padding:20px clamp(10px,2vw,22px);border-left:1px solid var(--line)}
+.fig:first-child{border-left:0;padding-left:0}
+.fig b{display:block;font-size:clamp(28px,3.6vw,40px);line-height:1;color:var(--ink)}
+.fig span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.figs{grid-template-columns:minmax(0,1fr)}.fig{border-left:0;padding-left:0}.fig+.fig{border-top:1px solid var(--line)}}
+.about{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about .big{font-size:clamp(20px,2.2vw,24px);line-height:1.5;font-weight:600}
+.about .big+p{color:var(--soft);margin-top:16px;max-width:62ch}
+.prin{display:grid;gap:14px}
+.pr{border-left:3px solid var(--route);padding:4px 0 4px 16px}
+.pr b{display:block;font-size:18px}
+.pr span{color:var(--soft)}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+.legend p.intro{color:var(--soft);margin-bottom:22px}
+.cert{color:var(--ink)}
+.certs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.cert{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:6px 12px 5px 8px;background:var(--card)}
+.cert svg{flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:800;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--route);border-color:var(--route);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+.map svg{width:100%;height:auto;display:block}
+.map .t{font:600 13px Overpass,sans-serif;fill:var(--ink)}
+.map .ts{font:400 11.5px Overpass,sans-serif;fill:var(--soft)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:18px;font-size:14px;color:var(--soft)}
+.facts b{color:var(--ink)}
+/* experience */
+.route{position:relative;padding-left:34px;display:grid;gap:34px}
+.route::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;border-left:4px dashed var(--route)}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;left:-34px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--route)}
+.stop .when{font-size:14px;font-weight:600;color:var(--contour)}
+.stop h3{margin:2px 0 2px}
+.stop .org{color:var(--soft);margin-bottom:8px}
+.stop ul{margin:0;padding-left:20px;max-width:75ch}
+.stop li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:13px;font-weight:600;padding:3px 9px 2px;border-radius:6px;background:var(--sea)}
+/* skills */
+.band{background:var(--sea)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.sk{background:var(--land);border:1px solid var(--line);border-radius:8px;padding:20px}
+.sk h3{font-size:17px;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;border:3px solid var(--route)}
+.explore{margin-top:22px;color:var(--soft)}
+.explore b{color:var(--ink)}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.s{border:1px solid var(--line);border-radius:6px;transition:border-color .2s,transform .2s;padding:22px;background:var(--card);display:grid;gap:10px;align-content:start}
+.s .ic{width:44px;height:44px}
+.s p{color:var(--soft)}
+.s .out{font-size:14.5px;color:var(--ink);border-top:1px dashed var(--line);padding-top:10px}
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.p{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.p.big{grid-column:span 3;border-top:3px solid var(--route)}
+.p.half{grid-column:span 3}
+.p.idea{background:transparent;border:1.5px dashed var(--line)}
+.p .st.cpt{color:var(--route)}
+.sub{font-size:clamp(22px,2.6vw,28px);margin:56px 0 8px}
+.p,.s{transition:border-color .2s,transform .2s}.p:hover,.s:hover{border-color:var(--route);transform:translateY(-3px)}
+.p .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.p .st{font-size:13px;font-weight:600;color:var(--contour);flex:none}
+.p.big h3{font-size:24px}
+.p p{color:var(--soft)}
+.p .go{margin-top:auto;font-weight:800;color:var(--route);text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.p .go:hover{text-decoration:underline}
+.p .muted{margin-top:auto;font-size:14px;color:var(--soft);min-height:44px;display:flex;align-items:center}
+@media(max-width:980px){.p,.p.big,.p.half{grid-column:span 3}.p.idea:last-child{grid-column:span 6}}
+@media(max-width:640px){.p,.p.big,.p.half,.p.idea:last-child{grid-column:span 6}}
+/* news */
+.newshead{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.chips{display:flex;gap:8px}
+.chips button{font:600 15px Overpass,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.upd{font-size:14px;color:var(--soft)}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.n{display:flex;flex-direction:column;gap:8px;background:var(--land);border:1px solid var(--line);border-radius:8px;padding:16px 18px;text-decoration:none}
+.n:hover{border-color:var(--route)}
+.n .meta{display:flex;gap:10px;font-size:13px;color:var(--soft)}
+.n .k{font-weight:800;color:var(--contour)}
+.n .k.ai{color:var(--route)}
+.n b{font-size:16.5px;line-height:1.35}
+/* certs + contact */
+.certgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.c{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.c b{display:block;line-height:1.3}
+.c span{font-size:14px;color:var(--soft)}
+.contact{background:radial-gradient(90% 120% at 20% 0%,#12303c 0%,#081117 70%)}
+.contact .lede{color:var(--soft)}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.cl a{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:color-mix(in srgb,var(--card) 70%,transparent);text-decoration:none}
+.cl a:hover{border-color:var(--route)}
+.cl small{font-size:14px;opacity:.75;overflow-wrap:anywhere}
+footer{padding:26px 0;font-size:14px;color:var(--soft)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{order:-1;margin-inline:-8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.p,.s{transition:none}.p:hover,.s:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="assets/ma-monogram.png" alt="" width="34" height="34">Mouad Ait Ha</a>
+  <div class="links">
+   <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#contact">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <div class="wrap">
+  <div class="legend">
+   <p class="coord">33.57° N · 7.59° W · Casablanca</p>
+   <h1>Mouad Ait&nbsp;Ha</h1>
+   <p class="role">Cloud Data &amp; AI Engineer</p>
+   <p class="claim">I build the data platforms companies run on, and the AI that <em>earns their trust</em>.</p>
+   <p class="intro">Production pipelines on Google Cloud by day. Retrieval, agents with guardrails and context infrastructure for LLM apps by night.</p>
+   <div class="certs">
+    <span class="cert"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="var(--route)" stroke-width="2.6"/></svg>Google Cloud Professional Data Engineer</span>
+    <span class="cert"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3 3 7-7" fill="none" stroke="var(--route)" stroke-width="2.6"/></svg>Google Cloud Professional ML Engineer</span>
+   </div>
+   <div class="btns">
+    <a class="btn main" href="#projects">See my work</a>
+    <a class="btn" href="#contact">Get in touch</a>
+    <a class="btn" href="https://github.com/MouadAH2003">GitHub</a>
+   </div>
+   <div class="facts"><span><b>Based in</b> Morocco</span><span><b>Speaks</b> Arabic, French, English</span><span><b>Open to</b> roles and freelance work</span></div>
+  </div>
+
+  <div class="map" aria-label="Map of a data route from sources to AI agents">
+   <svg id="map" viewBox="0 0 600 500" role="img">
+    <defs>
+     <path id="blob" d="M-180,0 C-182,-92 -84,-150 20,-142 C132,-132 192,-62 182,12 C172,92 82,148 -8,140 C-110,132 -178,84 -180,0Z"/>
+    </defs>
+    <g stroke="var(--ink)" stroke-opacity=".08">
+     <path d="M0 100H600M0 200H600M0 300H600M0 400H600M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500"/>
+    </g>
+    <path d="M40,470 C10,380 60,300 50,220 C40,140 110,60 220,48 C330,36 420,20 520,60 C590,90 600,190 570,260 C545,320 590,400 540,460 C470,505 120,505 40,470Z" fill="var(--land)" stroke="var(--ink)" stroke-width="1.5"/>
+    <g fill="none" stroke="var(--contour)" stroke-width="1.3" stroke-opacity=".6">
+     <use href="#blob" transform="translate(300,300) scale(1.25 1.05)"/>
+     <use href="#blob" transform="translate(305,295) scale(1 .85)"/>
+     <use href="#blob" transform="translate(310,290) scale(.75 .65)"/>
+     <use href="#blob" transform="translate(315,288) scale(.5 .44)"/>
+     <use href="#blob" transform="translate(318,286) scale(.26 .24)"/>
+     <use href="#blob" transform="translate(470,140) scale(.55 .5) rotate(-20)"/>
+     <use href="#blob" transform="translate(472,138) scale(.36 .33) rotate(-20)"/>
+     <use href="#blob" transform="translate(474,136) scale(.18 .17) rotate(-20)"/>
+    </g>
+    <path id="route" d="M95,420 C140,390 150,340 185,315 S280,330 300,300 S260,215 300,190 S410,230 430,250 S455,150 480,120" fill="none" stroke="var(--route)" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round"/>
+    <circle r="7" fill="var(--route)" id="runner"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+    <g id="stops"></g>
+    <g transform="translate(70,70)" stroke="var(--ink)" fill="none" stroke-width="1.5">
+     <circle r="20"/><path d="M0,-28 L6,0 L0,28 L-6,0Z" fill="var(--ink)" fill-opacity=".85"/>
+     <text class="t" y="-33" text-anchor="middle" stroke="none">N</text>
+    </g>
+    <g transform="translate(360,462)">
+     <path d="M0,0H140" stroke="var(--ink)" stroke-width="3"/><path d="M0,-5V5M70,-5V5M140,-5V5" stroke="var(--ink)" stroke-width="1.5"/>
+     <text class="ts" x="0" y="-10">raw</text><text class="ts" x="140" y="-10" text-anchor="end">insight</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+ <div class="wrap"><div class="figs" id="figs"></div></div>
+</header>
+
+<section id="about">
+ <div class="wrap about">
+  <div>
+   <h2>About me</h2>
+   <p class="big">I'm a data engineer who got hooked on what happens after the data lands: the models, the retrieval and the agents that turn it into decisions.</p>
+   <p>Today I run a production data platform on BigQuery for a consulting firm in Casablanca. On my own time I build the AI layer on top: context infrastructure, multi-agent pipelines and forecasting tools. I hold an engineering degree from ENSAO and two Google Cloud Professional certifications.</p>
+  </div>
+  <div class="prin" id="prin"></div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">From hardening Kubernetes clusters to running a production data platform on BigQuery.</p>
+  <div class="route" id="exp"></div>
+ </div>
+</section>
+
+<section id="skills" class="band">
+ <div class="wrap">
+  <h2>What I work with</h2>
+  <p class="lede">Data engineering on Google Cloud is my day job. Retrieval, agents and MLOps are where I build on my own time.</p>
+  <div class="skills" id="sk"></div>
+  <p class="explore"><b>Currently exploring:</b> LangGraph and CrewAI, the Model Context Protocol (MCP), and evaluation and guardrails for LLM agents.</p>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <h2>How I can help</h2>
+  <p class="lede">I take on data and AI engineering work for teams and founders, from a first pipeline to an agent in production.</p>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section id="projects" class="band">
+ <div class="wrap">
+  <h2>Projects</h2>
+  <p class="lede">Things I built to go deeper than the day job: context infrastructure for LLM apps, multi-agent security and forecasting.</p>
+  <div class="proj" id="pr"></div>
+  <h3 class="sub">On the drawing board: BigQuery agents</h3>
+  <p class="lede">Concepts I'm designing next. They aren't built yet.</p>
+  <div class="proj" id="cc"></div>
+ </div>
+</section>
+
+<section id="news">
+ <div class="wrap">
+  <div class="newshead">
+   <div><h2>Data &amp; AI, this week</h2><p class="upd" id="upd">Loading the latest headlines…</p></div>
+   <div class="chips" role="group" aria-label="Filter news">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="ai" aria-pressed="false">AI</button>
+    <button type="button" data-f="data" aria-pressed="false">Data</button>
+   </div>
+  </div>
+  <div class="news" id="nw"></div>
+ </div>
+</section>
+
+<section id="certifications" class="band">
+ <div class="wrap">
+  <h2>Certifications &amp; education</h2>
+  <p class="lede">Certified on the platform I build on every day.</p>
+  <div class="certgrid" id="ce"></div>
+ </div>
+</section>
+
+<section id="contact" class="contact dark">
+ <div class="wrap">
+  <h2>Let's build something</h2>
+  <p class="lede">Open to data and AI engineering roles, freelance projects and collaborations. LinkedIn or email is the fastest way to reach me.</p>
+  <div class="cl" id="cl"></div>
+ </div>
+</section>
+
+<footer><div class="wrap">© <span id="yr"></span> Mouad Ait Ha · Built with plain HTML, hosted free on GitHub Pages. News refreshes daily from public feeds.</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+
+const stops=[
+ {x:95,y:420,t:'Sources',s:'APIs, files, streams',dx:14,dy:4},
+ {x:185,y:315,t:'Ingest',s:'Pub/Sub · Kafka',dx:-16,dy:-14,a:'end'},
+ {x:300,y:300,t:'Warehouse',s:'BigQuery · dbt',dx:16,dy:24},
+ {x:300,y:190,t:'Orchestrate',s:'Airflow · Composer',dx:-16,dy:-6,a:'end'},
+ {x:430,y:250,t:'Retrieve',s:'RAG · pgvector',dx:16,dy:20},
+ {x:480,y:120,t:'Agents',s:'Claude · Gemini · ADK',dx:-14,dy:-22,a:'end'}];
+document.getElementById('stops').innerHTML=stops.map(p=>`<g><circle cx="${p.x}" cy="${p.y}" r="10" fill="var(--land)" stroke="var(--route)" stroke-width="4"/><text class="t" x="${p.x+p.dx}" y="${p.y+p.dy}" text-anchor="${p.a||'start'}">${p.t}</text><text class="ts" x="${p.x+p.dx}" y="${p.y+p.dy+15}" text-anchor="${p.a||'start'}">${p.s}</text></g>`).join('');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('runner').remove();
+
+const figs=[['30–40%','reporting costs cut with serverless automation'],['5','agents in my security remediation pipeline'],['9','forecasting models in Horizon']];
+document.getElementById('figs').innerHTML=figs.map(([b,s])=>`<div class="fig"><b>${b}</b><span>${s}</span></div>`).join('');
+const prin=[['Production first','Pipelines and services built to run unattended, with monitoring and tests from day one.'],['Guardrails before autonomy','Agents start read-only, and risky actions wait for a human to approve them.'],['Measure it','Every AI feature ships with an evaluation set, so quality is a number you can track.']];
+document.getElementById('prin').innerHTML=prin.map(([b,s])=>`<div class="pr"><b>${b}</b><span>${s}</span></div>`).join('');
+
+const exp=[
+ {when:'Sep 2025 – present',role:'Data Engineer, Google Cloud',org:'VISEO · Casablanca',pts:['Run a production data platform that brings many multi-source feeds into BigQuery through a medallion architecture (raw, ODS, warehouse, marts) for several business teams.','Keep the data that BI and AI teams rely on complete, available and trustworthy.','Supervise and tune Cloud Composer (Airflow) pipelines and Dataiku scenarios, and ship production fixes and new features.'],tags:['BigQuery','Cloud Composer','Airflow','Dataiku','GCS','SQL','Python']},
+ {when:'Feb 2025 – Aug 2025',role:'Data Engineer intern (final-year project)',org:'VISEO · Casablanca',pts:['Migrated an IT service management platform to a cloud-native, serverless architecture on Google Cloud.','Automated it with infrastructure as code, cutting reporting costs by 30 to 40%.','Built real-time Tableau dashboards for KPI tracking.'],tags:['Cloud Functions','Eventarc','BigQuery','Terraform','Tableau','Python']},
+ {when:'Jul 2024 – Aug 2024',role:'DevSecOps intern',org:'DXC Technology · Morocco',pts:['Audited and hardened a Kubernetes (AKS) cluster against CIS benchmarks: network policies, automated TLS with cert-manager, and HAProxy.'],tags:['Kubernetes','AKS','kube-bench','cert-manager','Shell']}];
+document.getElementById('exp').innerHTML=exp.map(e=>`<div class="stop"><div class="when">${e.when}</div><h3>${e.role}</h3><div class="org">${e.org}</div><ul>${e.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="tags">${e.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
+
+const skills=[
+ ['Data engineering',['BigQuery','Cloud Composer','Airflow','Dataflow / Beam','Pub/Sub','Kafka','Spark','dbt','Dataiku','ETL / ELT']],
+ ['Generative & agentic AI',['LLMs','RAG','Tool calling','Multi-agent orchestration','Agent evaluation','Claude','Gemini','Google ADK','LangChain','LlamaIndex']],
+ ['Retrieval',['Hybrid search','Embeddings','pgvector','Qdrant','Context provenance']],
+ ['Machine learning',['Vertex AI','TensorFlow','PyTorch','MLflow','Time-series forecasting','Hugging Face']],
+ ['Cloud & MLOps',['Google Cloud','AWS','Azure','Terraform','Docker','Kubernetes','GitHub Actions','CI/CD']],
+ ['Backend & languages',['Python','SQL','FastAPI','Flask','PostgreSQL','MongoDB','Redis','Java','JavaScript','Bash']]];
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div class="sk"><h3><span class="dot"></span>${h}</h3><div class="tags">${l.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
+
+const ic={
+ pipe:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="8" width="12" height="10" rx="2"/><rect x="28" y="26" width="12" height="10" rx="2"/><path d="M16 13h7a3 3 0 0 1 3 3v10a3 3 0 0 0 3 3" stroke="var(--route)"/></svg>',
+ wave:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 22c4-8 8-8 12 0s8 8 12 0 8-8 12 0" stroke="var(--route)"/><path d="M4 32h36M4 12h36" stroke-opacity=".4"/></svg>',
+ doc:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 5h16l8 8v26H10z"/><circle cx="24" cy="26" r="6" stroke="var(--route)"/><path d="M28.5 30.5L34 36" stroke="var(--route)"/></svg>',
+ bot:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="8" y="13" width="28" height="22" rx="6"/><path d="M22 6v7"/><circle cx="16" cy="24" r="2.5" fill="var(--route)" stroke="none"/><circle cx="28" cy="24" r="2.5" fill="var(--route)" stroke="none"/><path d="M17 30h10"/></svg>',
+ ship:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 28h32l-4 9H10z"/><rect x="12" y="16" width="8" height="8"/><rect x="22" y="16" width="8" height="8" stroke="var(--route)"/><rect x="17" y="7" width="8" height="8"/></svg>',
+ check:'<svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 5l14 5v11c0 9-6 15-14 18C14 36 8 30 8 21V10z"/><path d="M15 22l5 5 9-10" stroke="var(--route)"/></svg>'};
+const svc=[
+ ['pipe','Data platforms on Google Cloud','Design and build warehouses and pipelines on BigQuery, with a clear medallion structure and orchestration in Airflow / Cloud Composer.','A warehouse your BI and AI teams can trust.'],
+ ['wave','Streaming and real-time pipelines','Event-driven ingestion with Pub/Sub, Kafka, Dataflow or Spark, feeding live dashboards and alerts.','Fresh data in seconds instead of overnight.'],
+ ['doc','RAG and retrieval systems','Document ingestion, chunking, hybrid search and vector databases, with provenance for every answer.','An assistant that answers from your own documents.'],
+ ['bot','Agentic AI with guardrails','Multi-step agents with tool calling, human approval for risky actions, and an evaluation set to measure quality.','Automation you can audit before you trust it.'],
+ ['ship','MLOps and cloud infrastructure','Containerise and deploy models and AI services with Terraform, Docker, Kubernetes and CI/CD.','Models that leave the notebook and stay healthy in production.'],
+ ['check','Data quality and pipeline audits','Review existing pipelines for failures, cost and data quality, and set up checks and monitoring.','Fewer broken dashboards and a smaller cloud bill.']];
+document.getElementById('svc').innerHTML=svc.map(([i,h,p,o])=>`<div class="s">${ic[i]}<h3>${h}</h3><p>${p}</p><div class="out">${o}</div></div>`).join('');
+
+const gh='https://github.com/MouadAH2003/';
+const proj=[
+ {n:'ContextOS',c:'big',st:'In active development',d:'Local-first infrastructure for AI apps. It ingests documents, chunks and embeds them, and assembles versioned context packages with full provenance for every item, plus validation for stale, duplicate and conflicting context.',t:['FastAPI','PostgreSQL + pgvector','SQLAlchemy','Alembic','Docker','pytest'],r:'ContextOS'},
+ {n:'SecureLoop',c:'big',st:'GitLab AI Hackathon',d:'A five-agent pipeline that turns a security scanner finding into a merge-ready fix: context collection, exploitability analysis that dismisses false positives early, patch and regression test, OWASP / NIST / CIS mapping, and a documented merge request.',t:['Python','Claude','GitLab Duo Agent Platform','Flask','54 tests'],r:'SecureLoop'},
+ {n:'Horizon',c:'half',st:'Forecasting',d:'A time-series forecasting toolkit with nine models, rolling-origin backtests, prediction intervals and anomaly detection, exposed through a CLI, an MCP server and an AI agent that drives the tools.',t:['Python','statsforecast','LightGBM','MCP','CI'],r:'horizon'},
+ {n:'DataOps agent for BigQuery',c:'half',st:'Agent',d:'An agent that watches BigQuery pipelines, diagnoses failures, scores them and suggests cost savings. Read-only by design, with no action taken without human approval and a small evaluation set.',t:['Google ADK','Gemini','BigQuery','Tool calling'],r:''}];
+const card=p=>`<article class="p ${p.c}"><div class="top"><h3>${p.n}</h3><span class="st${p.c==='idea'?' cpt':''}">${p.st}</span></div><p>${p.d}</p><div class="tags">${p.t.map(t=>`<span class="tag">${t}</span>`).join('')}</div>${p.r?`<a class="go" href="${gh}${p.r}">View on GitHub →</a>`:`<span class="muted">${p.c==='idea'?'Concept: designed, not built yet':'Code not public yet'}</span>`}</article>`;
+document.getElementById('pr').innerHTML=proj.map(card).join('');
+const ideas=[
+ {n:'BigQuery cost guardian',c:'idea',st:'Concept',d:'An agent that reads job history and billing data, flags the most expensive queries and tables, and proposes partitioning, clustering or materialized views with an estimated saving for each.',t:['BigQuery','INFORMATION_SCHEMA','Gemini','Google ADK'],r:''},
+ {n:'Ask-your-warehouse analyst',c:'idea',st:'Concept',d:'A natural-language analyst over BigQuery that writes SQL against a governed semantic layer, dry-runs every query to check its cost first, and only ever reads data.',t:['BigQuery','Text-to-SQL','dbt semantic layer','Evaluation set'],r:''},
+ {n:'Data quality sentinel',c:'idea',st:'Concept',d:'An agent that watches a medallion warehouse for freshness gaps, schema drift and volume anomalies, explains the likely cause and opens a ticket with the evidence attached.',t:['BigQuery','Cloud Composer','Dataplex','Anomaly detection'],r:''}];
+document.getElementById('cc').innerHTML=ideas.map(card).join('');
+
+const badge='<svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="17" r="12" stroke="currentColor" stroke-width="2"/><path d="M13 27l-3 10 10-4 10 4-3-10" stroke="var(--route)" stroke-width="2"/><path d="M15 17l4 4 7-8" stroke="var(--route)" stroke-width="2.4"/></svg>';
+const cap='<svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 15l17-8 17 8-17 8z"/><path d="M10 19v9c5 4 15 4 20 0v-9" stroke="var(--route)"/></svg>';
+const ce=[[badge,'Professional Data Engineer','Google Cloud'],[badge,'Professional Machine Learning Engineer','Google Cloud'],[badge,'GKE specialization','Google Cloud'],[badge,'Airflow 3 Fundamentals','Astronomer'],[cap,'State engineering degree','ENSAO, Oujda · 2020 – 2025']];
+document.getElementById('ce').innerHTML=ce.map(([i,b,s])=>`<div class="c">${i}<div><b>${b}</b><span>${s}</span></div></div>`).join('');
+
+const cl=[['Email','mouadaitha@gmail.com','mailto:mouadaitha@gmail.com'],['LinkedIn','in/mouad-ait-ha-67427521b','https://www.linkedin.com/in/mouad-ait-ha-67427521b/'],['GitHub','MouadAH2003','https://github.com/MouadAH2003'],['Kaggle','mo0103','https://kaggle.com/mo0103'],['Medium','@mouadaitha','https://medium.com/@mouadaitha']];
+document.getElementById('cl').innerHTML=cl.map(([a,b,u])=>`<a href="${u}"><b>${a}</b><small>${b}</small></a>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* news */
+const nw=document.getElementById('nw'),upd=document.getElementById('upd');
+let items=[],filter='all';
+const fmt=d=>{if(!d)return'';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-GB',{day:'numeric',month:'short'})};
+const draw=()=>{
+ const list=items.filter(i=>filter==='all'||i.category===filter).slice(0,12);
+ nw.innerHTML=list.length?list.map(i=>`<a class="n" href="${esc(safeUrl(i.url))}" rel="noopener"><span class="meta"><span class="k ${i.category==='ai'?'ai':''}">${i.category==='ai'?'AI':'Data'}</span><span>${esc(i.source)}</span><span>${esc(fmt(i.date))}</span></span><b>${esc(i.title)}</b></a>`).join(''):'<p class="upd">No headlines to show right now.</p>';
+};
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{
+ filter=b.dataset.f;document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();}));
+fetch('data/news.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
+ items=Array.isArray(j.items)?j.items:[];
+ const d=new Date(j.updated);
+ upd.textContent=isNaN(d)?'Headlines from Google Cloud, Hugging Face, OpenAI, MIT Technology Review and more.':`Refreshed ${d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} from public feeds. Updates every morning.`;
+ draw();
+}).catch(()=>{upd.textContent='The news feed could not load. Try again in a moment.'});
+}
+</script>
+</body>
+</html>
