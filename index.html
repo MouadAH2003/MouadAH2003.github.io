@@ -7,6 +7,19 @@
 <meta name="description" content="Mouad AIT HA, Cloud Data & AI Engineer in Morocco. Google Cloud Professional Data Engineer and Machine Learning Engineer building data platforms, RAG and agentic AI systems.">
 <meta property="og:title" content="Mouad AIT HA · Cloud Data & AI Engineer">
 <meta property="og:description" content="Data platforms on Google Cloud, retrieval and agentic AI, MLOps.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://mouadah2003.github.io/">
+<meta property="og:site_name" content="Mouad AIT HA">
+<meta property="og:image" content="https://mouadah2003.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mouad AIT HA, Cloud Data and AI Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mouad AIT HA · Cloud Data & AI Engineer">
+<meta name="twitter:description" content="Data platforms on Google Cloud, retrieval and agentic AI, MLOps.">
+<meta name="twitter:image" content="https://mouadah2003.github.io/assets/og.png">
+<link rel="canonical" href="https://mouadah2003.github.io/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mouad AIT HA", "url": "https://mouadah2003.github.io/", "image": "https://mouadah2003.github.io/assets/og.png", "jobTitle": "Cloud Data & AI Engineer", "address": {"@type": "PostalAddress", "addressLocality": "Casablanca", "addressCountry": "MA"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "ENSAO, École Nationale des Sciences Appliquées d'Oujda"}, "knowsAbout": ["Google Cloud", "BigQuery", "Data engineering", "Apache Airflow", "Retrieval-augmented generation", "Agentic AI", "MLOps", "Terraform"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Google Cloud Professional Data Engineer"}, {"@type": "EducationalOccupationalCredential", "name": "Google Cloud Professional Machine Learning Engineer"}], "sameAs": ["https://github.com/MouadAH2003", "https://www.linkedin.com/in/mouad-ait-ha-67427521b/", "https://kaggle.com/mo0103", "https://medium.com/@mouadaitha"]}</script>
 <link rel="icon" href="https://github.com/MouadAH2003.png?size=64">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,7 +241,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft)}
 <section id="experience">
  <div class="wrap">
   <h2>Experience</h2>
-  <p class="lede">From hardening Kubernetes clusters to running a production data platform on BigQuery.</p>
+  <p class="lede">From a cloud migration to running a production data platform on BigQuery.</p>
   <div class="route" id="exp"></div>
  </div>
 </section>
@@ -315,8 +328,7 @@ document.getElementById('prin').innerHTML=prin.map(([b,s])=>`<div class="pr"><b>
 
 const exp=[
  {when:'Sep 2025 – present',role:'Data Engineer, Google Cloud',org:'IT consulting firm · Casablanca',pts:['Run a production data platform that brings many multi-source feeds into BigQuery through a medallion architecture (raw, ODS, warehouse, marts) for several business teams.','Keep the data that BI and AI teams rely on complete, available and trustworthy.','Supervise and tune Cloud Composer (Airflow) pipelines and Dataiku scenarios, and ship production fixes and new features.'],tags:['BigQuery','Cloud Composer','Airflow','Dataiku','GCS','SQL','Python']},
- {when:'Feb 2025 – Aug 2025',role:'Data Engineer intern (final-year project)',org:'IT consulting firm · Casablanca',pts:['Migrated an IT service management platform to a cloud-native, serverless architecture on Google Cloud.','Automated it with infrastructure as code, cutting reporting costs by 30 to 40%.','Built real-time Tableau dashboards for KPI tracking.'],tags:['Cloud Functions','Eventarc','BigQuery','Terraform','Tableau','Python']},
- {when:'Jul 2024 – Aug 2024',role:'DevSecOps intern',org:'DXC Technology · Morocco',pts:['Audited and hardened a Kubernetes (AKS) cluster against CIS benchmarks: network policies, automated TLS with cert-manager, and HAProxy.'],tags:['Kubernetes','AKS','kube-bench','cert-manager','Shell']}];
+ {when:'Feb 2025 – Aug 2025',role:'Data Engineer intern (final-year project)',org:'IT consulting firm · Casablanca',pts:['Migrated an IT service management platform to a cloud-native, serverless architecture on Google Cloud.','Automated it with infrastructure as code, cutting reporting costs by 30 to 40%.','Built real-time Tableau dashboards for KPI tracking.'],tags:['Cloud Functions','Eventarc','BigQuery','Terraform','Tableau','Python']}];
 document.getElementById('exp').innerHTML=exp.map(e=>`<div class="stop"><div class="when">${e.when}</div><h3>${e.role}</h3><div class="org">${e.org}</div><ul>${e.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="tags">${e.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
 
 const skills=[
@@ -389,5 +401,6 @@ fetch('data/news.json',{cache:'no-cache',signal:ctl.signal}).then(r=>{if(!r.ok)t
 }).catch(()=>{clearTimeout(timer);hideNews()});
 }
 </script>
+<script data-goatcounter="https://mouadah2003.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
