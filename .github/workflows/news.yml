@@ -2,7 +2,9 @@ name: Refresh Data & AI news
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # every day at 06:00 UTC
+    # twice a day, off the top of the hour (GitHub may delay or skip busy slots)
+    - cron: "23 5 * * *"
+    - cron: "23 17 * * *"
   workflow_dispatch: {}
 
 permissions:

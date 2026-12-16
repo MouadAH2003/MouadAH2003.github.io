@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mouad AIT HA · Cloud Data & AI Engineer</title>
-<meta name="claude:search" content="A personal portfolio website for a cloud data and AI engineer, drawn like a dark survey map with a red-orange data route across copper contour lines. Visitors read about experience, skills, services and projects, and browse a daily-refreshed feed of data and AI news. Also known as a developer portfolio, personal homepage or resume site.">
 <meta name="description" content="Mouad AIT HA, Cloud Data & AI Engineer in Morocco. Google Cloud Professional Data Engineer and Machine Learning Engineer building data platforms, RAG and agentic AI systems.">
 <meta property="og:title" content="Mouad AIT HA · Cloud Data & AI Engineer">
 <meta property="og:description" content="Data platforms on Google Cloud, retrieval and agentic AI, MLOps.">
@@ -176,7 +175,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft)}
     <a class="btn" href="#contact">Get in touch</a>
     <a class="btn" href="https://github.com/MouadAH2003">GitHub</a>
    </div>
-   <div class="facts"><span><b>Based in</b> Morocco</span><span><b>Speaks</b> Arabic, French, English</span><span><b>Open to</b> roles and freelance work</span></div>
+   <div class="facts"><span><b>Based in</b> Morocco</span><span><b>Speaks</b> Arabic, French, English</span><span><b>Open to</b> new conversations</span></div>
   </div>
 
   <div class="map" aria-label="Map of a data route from sources to AI agents">
@@ -287,7 +286,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft)}
 <section id="contact" class="contact dark">
  <div class="wrap">
   <h2>Let's build something</h2>
-  <p class="lede">Open to data and AI engineering roles, freelance projects and collaborations. LinkedIn or email is the fastest way to reach me.</p>
+  <p class="lede">Always happy to talk data, AI and interesting projects. LinkedIn or email is the fastest way to reach me.</p>
   <div class="cl" id="cl"></div>
  </div>
 </section>
@@ -315,8 +314,8 @@ const prin=[['Production first','Pipelines and services built to run unattended,
 document.getElementById('prin').innerHTML=prin.map(([b,s])=>`<div class="pr"><b>${b}</b><span>${s}</span></div>`).join('');
 
 const exp=[
- {when:'Sep 2025 – present',role:'Data Engineer, Google Cloud',org:'VISEO · Casablanca',pts:['Run a production data platform that brings many multi-source feeds into BigQuery through a medallion architecture (raw, ODS, warehouse, marts) for several business teams.','Keep the data that BI and AI teams rely on complete, available and trustworthy.','Supervise and tune Cloud Composer (Airflow) pipelines and Dataiku scenarios, and ship production fixes and new features.'],tags:['BigQuery','Cloud Composer','Airflow','Dataiku','GCS','SQL','Python']},
- {when:'Feb 2025 – Aug 2025',role:'Data Engineer intern (final-year project)',org:'VISEO · Casablanca',pts:['Migrated an IT service management platform to a cloud-native, serverless architecture on Google Cloud.','Automated it with infrastructure as code, cutting reporting costs by 30 to 40%.','Built real-time Tableau dashboards for KPI tracking.'],tags:['Cloud Functions','Eventarc','BigQuery','Terraform','Tableau','Python']},
+ {when:'Sep 2025 – present',role:'Data Engineer, Google Cloud',org:'IT consulting firm · Casablanca',pts:['Run a production data platform that brings many multi-source feeds into BigQuery through a medallion architecture (raw, ODS, warehouse, marts) for several business teams.','Keep the data that BI and AI teams rely on complete, available and trustworthy.','Supervise and tune Cloud Composer (Airflow) pipelines and Dataiku scenarios, and ship production fixes and new features.'],tags:['BigQuery','Cloud Composer','Airflow','Dataiku','GCS','SQL','Python']},
+ {when:'Feb 2025 – Aug 2025',role:'Data Engineer intern (final-year project)',org:'IT consulting firm · Casablanca',pts:['Migrated an IT service management platform to a cloud-native, serverless architecture on Google Cloud.','Automated it with infrastructure as code, cutting reporting costs by 30 to 40%.','Built real-time Tableau dashboards for KPI tracking.'],tags:['Cloud Functions','Eventarc','BigQuery','Terraform','Tableau','Python']},
  {when:'Jul 2024 – Aug 2024',role:'DevSecOps intern',org:'DXC Technology · Morocco',pts:['Audited and hardened a Kubernetes (AKS) cluster against CIS benchmarks: network policies, automated TLS with cert-manager, and HAProxy.'],tags:['Kubernetes','AKS','kube-bench','cert-manager','Shell']}];
 document.getElementById('exp').innerHTML=exp.map(e=>`<div class="stop"><div class="when">${e.when}</div><h3>${e.role}</h3><div class="org">${e.org}</div><ul>${e.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="tags">${e.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
 
@@ -378,12 +377,16 @@ const draw=()=>{
 };
 document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{
  filter=b.dataset.f;document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();}));
-fetch('data/news.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
- items=Array.isArray(j.items)?j.items:[];
+const hideNews=()=>{document.getElementById('news').hidden=true;const l=document.querySelector('nav a[href="#news"]');if(l)l.hidden=true};
+const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),8000);
+fetch('data/news.json',{cache:'no-cache',signal:ctl.signal}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ clearTimeout(timer);
+ items=Array.isArray(j.items)?j.items.filter(i=>i&&i.title&&/^https:\/\//.test(i.url||'')):[];
+ if(!items.length)return hideNews();
  const d=new Date(j.updated);
  upd.textContent=isNaN(d)?'Headlines from Google Cloud, Hugging Face, OpenAI, MIT Technology Review and more.':`Refreshed ${d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})} from public feeds. Updates every morning.`;
  draw();
-}).catch(()=>{upd.textContent='The news feed could not load. Try again in a moment.'});
+}).catch(()=>{clearTimeout(timer);hideNews()});
 }
 </script>
 </body>
