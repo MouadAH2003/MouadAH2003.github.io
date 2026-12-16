@@ -1,11 +1,88 @@
 {
- "updated": "2026-12-16T12:16:21Z",
+ "updated": "2026-12-16T23:28:24Z",
  "items": [
+  {
+   "title": "Closing the loop from AI insights to action with one semantic model",
+   "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Introducing Ontology Manager: The control plane for your enterprise ontology",
+   "url": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-16"
+  },
   {
    "title": "Building Databricks’ cross-cloud billing and rating engine",
    "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
    "source": "Databricks",
    "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+   "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+   "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Google AI",
+   "category": "ai",
    "date": "2026-12-16"
   },
   {
@@ -16,30 +93,37 @@
    "date": "2026-12-16"
   },
   {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
    "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
    "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
    "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "How EOS built an AI agent for field service",
-   "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Building self-improving agents with Issue Detection powered by MLflow",
-   "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
-   "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
-   "source": "Databricks",
    "category": "data",
    "date": "2026-12-15"
   },
@@ -86,20 +170,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-15"
-  },
-  {
    "title": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "source": "Google AI",
@@ -121,13 +191,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "3 things we learned from 60 million AI interactions",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-15"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "source": "OpenAI",
@@ -142,74 +205,11 @@
    "date": "2026-12-15"
   },
   {
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-15"
-  },
-  {
    "title": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-15"
-  },
-  {
-   "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
-   "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-   "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-   "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "BAIR at CDC 2026",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-   "source": "BAIR",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-   "source": "BAIR",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-   "source": "BAIR",
-   "category": "ai",
-   "date": "2026-12-13"
   }
  ]
 }
