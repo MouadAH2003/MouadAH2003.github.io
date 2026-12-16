@@ -1,9 +1,30 @@
 {
- "updated": "2026-12-15T14:37:11Z",
+ "updated": "2026-12-16T12:16:21Z",
  "items": [
   {
-   "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
-   "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+   "title": "Building Databricks’ cross-cloud billing and rating engine",
+   "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+   "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How EOS built an AI agent for field service",
+   "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
    "source": "Databricks",
    "category": "data",
    "date": "2026-12-15"
@@ -16,6 +37,90 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+   "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+   "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+   "url": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+   "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+   "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
    "title": "3 things we learned from 60 million AI interactions",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "source": "Google AI",
@@ -23,8 +128,22 @@
    "date": "2026-12-15"
   },
   {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "source": "OpenAI",
    "category": "ai",
    "date": "2026-12-15"
@@ -44,45 +163,17 @@
    "date": "2026-12-14"
   },
   {
-   "title": "How to implement data retention policies with Auto-TTL",
-   "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-   "source": "Databricks",
+   "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+   "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+   "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-14"
   },
   {
-   "title": "The guide to real-time data processing tools in 2027",
-   "url": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
-   "source": "Databricks",
+   "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+   "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+   "source": "KDnuggets",
    "category": "data",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI",
-   "category": "ai",
    "date": "2026-12-14"
   },
   {
@@ -119,97 +210,6 @@
    "source": "BAIR",
    "category": "ai",
    "date": "2026-12-13"
-  },
-  {
-   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
-   "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
-   "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Why dim software factories are the way forward",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
-   "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads",
-   "url": "https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Build and query Looker from Antigravity",
-   "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
-   "url": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "A decade of Amazon Redshift at Flutter UKI",
-   "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-10"
   }
  ]
 }
