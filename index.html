@@ -53,19 +53,13 @@ nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--sea)}
 /* hero */
 .hero{background:radial-gradient(120% 90% at 75% 40%,#12303c 0%,#0b1820 55%,#081117 100%);padding:0;position:relative;border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,6vw,80px) clamp(24px,4vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,6vw,80px) clamp(32px,5vw,64px)}
 .legend{background:color-mix(in srgb,var(--land) 82%,transparent);border:1px solid var(--line);border-top:3px solid var(--route);border-radius:4px;padding:clamp(22px,3vw,38px);box-shadow:0 30px 60px -30px #000}
 .coord{font-size:14px;color:var(--contour);font-weight:600;margin-bottom:14px}
 .legend h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
 .role{font-size:clamp(18px,2vw,21px);font-weight:600;margin:10px 0 18px;color:var(--soft)}
 .claim{font-size:clamp(21px,2.4vw,26px);font-weight:800;line-height:1.25;margin-bottom:14px}
 .claim em{font-style:normal;color:var(--route)}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
-.fig{padding:20px clamp(10px,2vw,22px);border-left:1px solid var(--line)}
-.fig:first-child{border-left:0;padding-left:0}
-.fig b{display:block;font-size:clamp(28px,3.6vw,40px);line-height:1;color:var(--ink)}
-.fig span{font-size:14px;color:var(--soft)}
-@media(max-width:700px){.figs{grid-template-columns:minmax(0,1fr)}.fig{border-left:0;padding-left:0}.fig+.fig{border-top:1px solid var(--line)}}
 .about{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:start}
 .about .big{font-size:clamp(20px,2.2vw,24px);line-height:1.5;font-weight:600}
 .about .big+p{color:var(--soft);margin-top:16px;max-width:62ch}
@@ -224,7 +218,6 @@ footer{padding:26px 0;font-size:14px;color:var(--soft)}
    </svg>
   </div>
  </div>
- <div class="wrap"><div class="figs" id="figs"></div></div>
 </header>
 
 <section id="about">
@@ -321,8 +314,6 @@ const stops=[
 document.getElementById('stops').innerHTML=stops.map(p=>`<g><circle cx="${p.x}" cy="${p.y}" r="10" fill="var(--land)" stroke="var(--route)" stroke-width="4"/><text class="t" x="${p.x+p.dx}" y="${p.y+p.dy}" text-anchor="${p.a||'start'}">${p.t}</text><text class="ts" x="${p.x+p.dx}" y="${p.y+p.dy+15}" text-anchor="${p.a||'start'}">${p.s}</text></g>`).join('');
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('runner').remove();
 
-const figs=[['30–40%','reporting costs cut with serverless automation'],['5','agents in my security remediation pipeline'],['9','forecasting models in Horizon']];
-document.getElementById('figs').innerHTML=figs.map(([b,s])=>`<div class="fig"><b>${b}</b><span>${s}</span></div>`).join('');
 const prin=[['Production first','Pipelines and services built to run unattended, with monitoring and tests from day one.'],['Guardrails before autonomy','Agents start read-only, and risky actions wait for a human to approve them.'],['Measure it','Every AI feature ships with an evaluation set, so quality is a number you can track.']];
 document.getElementById('prin').innerHTML=prin.map(([b,s])=>`<div class="pr"><b>${b}</b><span>${s}</span></div>`).join('');
 
