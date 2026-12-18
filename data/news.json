@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-17T21:22:57Z",
+ "updated": "2026-12-18T11:29:54Z",
  "items": [
+  {
+   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-18"
+  },
   {
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+   "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+   "source": "Databricks",
    "category": "data",
    "date": "2026-12-17"
   },
@@ -18,20 +39,6 @@
   {
    "title": "Context is an enterprise-wide project, not a departmental one",
    "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
-   "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "AI for investment research, built on your own data",
-   "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
    "source": "Databricks",
    "category": "data",
    "date": "2026-12-17"
@@ -74,13 +81,6 @@
   {
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "url": "https://huggingface.co/blog/smolswarm",
    "source": "Hugging Face",
    "category": "ai",
    "date": "2026-12-17"
