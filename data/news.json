@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:14:20Z",
+ "updated": "2026-12-19T10:53:49Z",
  "items": [
   {
    "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
@@ -26,20 +26,6 @@
    "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
    "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
    "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "The Data Scientist Who Never Built a Model",
-   "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-   "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-   "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-18"
   },
@@ -86,8 +72,8 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI",
    "category": "ai",
    "date": "2026-12-18"
@@ -110,20 +96,6 @@
    "title": "Inside the Amazon OpenSearch Service optimized engine",
    "url": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/",
    "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-   "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-   "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-   "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-17"
   },
@@ -210,6 +182,34 @@
    "source": "AWS Big Data",
    "category": "data",
    "date": "2026-12-15"
+  },
+  {
+   "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+   "url": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-13"
   }
  ]
 }
