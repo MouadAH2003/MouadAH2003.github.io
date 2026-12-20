@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:22:27Z",
+ "updated": "2026-12-20T10:57:25Z",
  "items": [
   {
    "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
@@ -177,8 +177,8 @@
    "date": "2026-12-16"
   },
   {
-   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
    "source": "Google Cloud",
    "category": "data",
    "date": "2026-12-16"
