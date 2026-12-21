@@ -1,11 +1,116 @@
 {
- "updated": "2026-12-21T13:19:00Z",
+ "updated": "2026-12-21T23:41:03Z",
  "items": [
+  {
+   "title": "Insights Powered by Diagnostics",
+   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "AI for insurance underwriting, built on your own data",
+   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+   "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Production ML for the agentic era: 2026 in review",
+   "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+   "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-21"
+  },
   {
    "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
    "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
    "source": "KDnuggets",
    "category": "data",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "source": "BAIR",
+   "category": "ai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "source": "BAIR",
+   "category": "ai",
    "date": "2026-12-21"
   },
   {
@@ -23,45 +128,10 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Using Lakebase to make Lakebase more reliable",
-   "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
-   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
-   "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
    "title": "The Data Scientist Who Never Built a Model",
    "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
    "source": "KDnuggets",
    "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-   "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "source": "Hugging Face",
-   "category": "ai",
    "date": "2026-12-18"
   },
   {
@@ -79,44 +149,9 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-18"
-  },
-  {
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
-   "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-   "source": "Databricks",
    "category": "data",
    "date": "2026-12-17"
   },
@@ -135,13 +170,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-17"
-  },
-  {
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "source": "Google AI",
@@ -151,13 +179,6 @@
   {
    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "source": "Google AI",
    "category": "ai",
    "date": "2026-12-17"
@@ -189,27 +210,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-16"
-  },
-  {
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
-   "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-15"
   }
  ]
 }
