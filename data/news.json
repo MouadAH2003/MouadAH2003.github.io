@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-22T12:51:40Z",
+ "updated": "2026-12-22T22:12:46Z",
  "items": [
+  {
+   "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+   "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+   "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+   "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+   "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-22"
+  },
   {
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -37,20 +86,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-   "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
-   "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -79,27 +114,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-21"
-  },
-  {
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "source": "MIT Tech Review",
@@ -121,23 +135,9 @@
    "date": "2026-12-21"
   },
   {
-   "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-   "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-19"
-  },
-  {
    "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
    "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "The Data Scientist Who Never Built a Model",
-   "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-   "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-18"
   },
