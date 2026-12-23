@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-23T12:30:33Z",
+ "updated": "2026-12-23T21:59:51Z",
  "items": [
+  {
+   "title": "Mind the gap between rocket ships and reality",
+   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
+   "url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+   "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+   "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Top 6 Python Libraries for Structured LLM Outputs",
+   "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-23"
+  },
   {
    "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
    "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
@@ -11,20 +67,6 @@
   {
    "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
    "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-   "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-   "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
    "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-22"
@@ -79,13 +121,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Production ML for the agentic era: 2026 in review",
-   "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -103,13 +138,6 @@
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "source": "OpenAI",
    "category": "ai",
    "date": "2026-12-21"
   },
@@ -182,34 +210,6 @@
    "source": "Google AI",
    "category": "ai",
    "date": "2026-12-17"
-  },
-  {
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Closing the loop from AI insights to action with one semantic model",
-   "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-16"
   }
  ]
 }
