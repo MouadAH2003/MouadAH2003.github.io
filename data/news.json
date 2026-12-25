@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-25T12:26:01Z",
+ "updated": "2026-12-25T21:59:46Z",
  "items": [
-  {
-   "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-   "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-24"
-  },
   {
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -44,20 +37,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-   "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Top 6 Python Libraries for Structured LLM Outputs",
-   "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
    "title": "Animating worlds",
    "url": "https://openai.com/index/animating-worlds",
    "source": "OpenAI",
@@ -84,13 +63,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-23"
-  },
-  {
-   "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-   "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-22"
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -210,6 +182,34 @@
    "source": "Hugging Face",
    "category": "ai",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Closing the loop from AI insights to action with one semantic model",
+   "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+   "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+   "source": "Google Cloud",
+   "category": "data",
+   "date": "2026-12-16"
   }
  ]
 }
