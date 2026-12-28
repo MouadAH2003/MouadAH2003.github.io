@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-27T21:29:41Z",
+ "updated": "2026-12-28T14:37:15Z",
  "items": [
+  {
+   "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+   "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-28"
+  },
   {
    "title": "12 New Python Libraries You Need to Try in 2027",
    "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
@@ -53,13 +60,6 @@
   {
    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
    "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Top 6 Python Libraries for Structured LLM Outputs",
-   "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
    "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-23"
