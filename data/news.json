@@ -1,11 +1,25 @@
 {
- "updated": "2026-12-28T14:37:15Z",
+ "updated": "2026-12-29T01:11:01Z",
  "items": [
+  {
+   "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+   "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-28"
+  },
   {
    "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
    "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
    "source": "KDnuggets",
    "category": "data",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "category": "ai",
    "date": "2026-12-28"
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "source": "Google Cloud",
    "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Inside the Amazon OpenSearch Service optimized engine",
-   "url": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face",
-   "category": "ai",
    "date": "2026-12-17"
   }
  ]
