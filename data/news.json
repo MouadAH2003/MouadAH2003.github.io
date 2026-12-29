@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T01:11:01Z",
+ "updated": "2026-12-29T13:46:15Z",
  "items": [
+  {
+   "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
+   "url": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-29"
+  },
   {
    "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
    "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/",
@@ -68,13 +75,6 @@
    "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
    "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
    "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-   "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-   "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-23"
   },
