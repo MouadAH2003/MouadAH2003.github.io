@@ -1,12 +1,47 @@
 {
- "updated": "2026-12-29T13:46:15Z",
+ "updated": "2026-12-29T22:44:55Z",
  "items": [
+  {
+   "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+   "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "How a global trading firm runs real-time dashboards on 100x more data",
+   "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-29"
+  },
   {
    "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
    "url": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
    "source": "KDnuggets",
    "category": "data",
    "date": "2026-12-29"
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Deconstructing Lakebase",
+   "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+   "source": "Databricks",
+   "category": "data",
+   "date": "2026-12-28"
   },
   {
    "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
@@ -128,27 +163,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Insights Powered by Diagnostics",
-   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "AI for insurance underwriting, built on your own data",
-   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Multi-AI on Databricks: the 2026 models and how to choose",
-   "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-   "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-21"
-  },
-  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -196,20 +210,6 @@
    "source": "Hugging Face",
    "category": "ai",
    "date": "2026-12-18"
-  },
-  {
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "What’s new with Google Data Cloud",
-   "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-   "source": "Google Cloud",
-   "category": "data",
-   "date": "2026-12-17"
   }
  ]
 }
