@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-30T12:59:18Z",
+ "updated": "2026-12-30T22:49:28Z",
  "items": [
+  {
+   "title": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+   "url": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+   "url": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "When can an AI agent benefit from a Lakehouse?",
+   "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+   "source": "AWS Big Data",
+   "category": "data",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The 2027 Tech Stack for Vibe Coding",
+   "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+   "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+   "source": "KDnuggets",
+   "category": "data",
+   "date": "2026-12-30"
+  },
   {
    "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
    "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
@@ -65,20 +100,6 @@
    "date": "2026-12-28"
   },
   {
-   "title": "12 New Python Libraries You Need to Try in 2027",
-   "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-   "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-   "source": "KDnuggets",
-   "category": "data",
-   "date": "2026-12-24"
-  },
-  {
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
    "source": "MIT Tech Review",
@@ -89,27 +110,6 @@
    "title": "Mind the gap between rocket ships and reality",
    "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
    "source": "Databricks",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
-   "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan",
-   "url": "https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/",
-   "source": "AWS Big Data",
-   "category": "data",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
-   "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
-   "source": "AWS Big Data",
    "category": "data",
    "date": "2026-12-23"
   },
