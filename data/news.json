@@ -1,11 +1,18 @@
 {
- "updated": "2027-01-01T13:49:16Z",
+ "updated": "2027-01-01T22:49:29Z",
  "items": [
   {
    "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
    "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
    "source": "KDnuggets",
    "category": "data",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "category": "ai",
    "date": "2026-12-31"
   },
   {
@@ -41,13 +48,6 @@
    "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
    "source": "KDnuggets",
    "category": "data",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "source": "Hugging Face",
-   "category": "ai",
    "date": "2026-12-30"
   },
   {
